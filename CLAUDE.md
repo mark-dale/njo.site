@@ -17,4 +17,4 @@ Central home for Mark's public app pages and OTA firmware, published with GitHub
 - Local preview (optional): `bundle exec jekyll serve` if Jekyll is installed; otherwise check on the live site after pushing.
 
 ## Projects that use this
-- DoStuff, NEVigator (`dostuff/`, `nevigator/`), Zuroku (`zuroku/`, to add), AirSense (`firmware/airsense/`, manifest URL `https://mark-dale.github.io/njo.site/firmware/airsense/manifest.json`). TumblrPics uses a separate repo (`tumblrpics-oauth`).
+- DoStuff, NEVigator (`dostuff/`, `nevigator/`), Zuroku (`zuroku/`, to add), AirSense (`firmware/airsense/`, manifest URL `https://mark-dale.github.io/njo.site/firmware/airsense/` (the device adds `manifest.json` to a folder address)`). TumblrPics uses a separate repo (`tumblrpics-oauth`).
