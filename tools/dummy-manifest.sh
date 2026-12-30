@@ -11,11 +11,11 @@ set -euo pipefail
 project=$1; folder=$2; shift 2
 root=$(cd "$(dirname "$0")/.." && pwd)
 . "$root/tools/manifest-lib.sh"
-dir="$root/firmware/$project/$folder"; mkdir -p "$dir"
+dir="$root/$project/firmware/$folder"; mkdir -p "$dir"
 fake=$(printf '0%.0s' $(seq 64))
 entries=()
 for v in $(printf '%s\n' "$@" | sort -t. -k1,1n -k2,2n -k3,3n -k4,4n); do
-  entries+=("$(json_entry "$v" "$BASE_URL/$project/dummy/$project-$v.bin" "$fake")")
+  entries+=("$(json_entry "$v" "$SITE_URL/$project/firmware/dummy/$project-$v.bin" "$fake")")
 done
 write_manifest "$dir/manifest.json" "${entries[@]}"
 echo "Wrote $dir/manifest.json (dummy, no binaries):"; cat "$dir/manifest.json"

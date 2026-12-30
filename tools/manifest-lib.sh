@@ -2,7 +2,7 @@
 # Manifest: {"releases":[{"version":"…","url":"…","sha256":"…"},…]}, compact, newest last.
 # The device (src/OtaVersions.h) offers every newer version as an upgrade and only
 # the next-older one as a downgrade, so the manifest simply lists every release.
-BASE_URL="https://mark-dale.github.io/njo.site/firmware"
+SITE_URL="https://mark-dale.github.io/njo.site"   # files live at <app>/firmware/
 
 # json_entry <version> <url> <sha256>
 json_entry() { printf '{"version":"%s","url":"%s","sha256":"%s"}' "$1" "$2" "$3"; }
